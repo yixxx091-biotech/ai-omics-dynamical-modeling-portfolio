@@ -1,5 +1,11 @@
 # This repository intentionally contains documentation and selected results only.
 
+# Private local workspaces and Git-history backups
+/dev/
+/serious/
+/.repo-backups/
+/.agents/
+
 # Secrets and local configuration
 .env
 .env.*
