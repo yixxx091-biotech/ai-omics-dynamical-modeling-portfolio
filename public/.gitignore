@@ -1,0 +1,50 @@
+# This repository intentionally contains documentation and selected results only.
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Source code and notebooks
+*.py
+*.pyc
+*.ipynb
+*.js
+*.ts
+*.java
+*.c
+*.cc
+*.cpp
+*.h
+*.hpp
+*.sh
+*.ps1
+*.bat
+
+# Models, datasets, archives, and analysis objects
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npy
+*.npz
+*.h5
+*.h5ad
+*.loom
+*.bam
+*.bai
+*.zip
+*.tar
+*.gz
+
+# Logs, caches, and editor files
+*.log
+*.out
+__pycache__/
+.pytest_cache/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,7 @@
+target,n_cells,n_genes,mode,time_key,status
+Non-Targeting,28,500,dynamical,latent_time,done
+GSK3A,20,500,dynamical,latent_time,done
+PAIP2,20,500,dynamical,latent_time,done
+TMPRSS2,15,500,dynamical,latent_time,done
+PPIB,15,500,dynamical,latent_time,done
+JUN,17,500,dynamical,latent_time,done
