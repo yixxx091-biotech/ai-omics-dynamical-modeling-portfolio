@@ -63,10 +63,32 @@ See:
 
 ### Dynamical forecasting examples
 
-Three representative held-out forecasting plots are included under
-[`results/lazynet`](results/lazynet/). The retained experiment reported
-continuous trajectory metrics including Pearson correlation of approximately
-`0.800`, NMSE of `0.375`, and RMSE of `0.281`.
+Two matched held-out rollout evaluations are included under
+[`results/lazynet`](results/lazynet/). Both use the same 16-feature dataset,
+model scale, seed, preprocessing, 512-epoch budget, and four refinement steps.
+They differ in loss balancing:
+
+| Run | Loss balancing | Pearson | RMSE | NMSE | Directional AUC |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 26 | Fixed point, derivative, and semigroup weights | 0.829 | 0.259 | 0.318 | 0.509 |
+| 28 | ReLoBRaLo over derivative and semigroup losses | **0.842** | 0.273 | 0.353 | 0.476 |
+
+Run 26 gives the lower absolute and normalized error. Run 28 gives the higher
+trajectory correlation, showing that adaptive loss balancing changes the
+optimization tradeoff rather than dominating every metric. The corresponding
+[machine-readable comparison](results/lazynet/run26_run28_metrics.csv) and
+sample plots are retained so the result is inspectable rather than represented
+by a single best-looking score.
+
+Run 26 examples:
+
+- [Sample 0](results/lazynet/run26_sample0.png)
+- [Sample 5](results/lazynet/run26_sample5.png)
+
+Run 28 examples:
+
+- [Sample 0](results/lazynet/run28_sample0.png)
+- [Sample 5](results/lazynet/run28_sample5.png)
 
 These plots demonstrate experimental behavior; they are not a claim of
 clinical, regulatory, or universal predictive validity.
