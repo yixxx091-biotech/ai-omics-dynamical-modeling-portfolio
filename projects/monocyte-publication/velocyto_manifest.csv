@@ -1,0 +1,12 @@
+sample,condition,cellranger_path,path
+pbs1,PBS,data/cellranger/pbs1,data/velocyto/pbs1.loom
+pbs2,PBS,data/cellranger/pbs2,data/velocyto/pbs2.loom
+pbs3,PBS,data/cellranger/W_PBS,data/velocyto/W_PBS.loom
+lps1,LPS,data/cellranger/lps1,data/velocyto/lps1.loom
+lps2,LPS,data/cellranger/lps2,data/velocyto/lps2.loom
+lps3,LLPS,data/cellranger/W_LLPS,data/velocyto/W_LLPS.loom
+hps1,HLPS,data/cellranger/W_HLPS,data/velocyto/W_HLPS.loom
+pba1,4-PBA,data/cellranger/A4PBA1,data/velocyto/A4PBA1.loom
+pba2,4-PBA,data/cellranger/A4PBA2,data/velocyto/A4PBA2.loom
+lpspba1,LPS+4-PBA,data/cellranger/lps4pba1,data/velocyto/lps4pba1.loom
+lpspba2,LPS+4-PBA,data/cellranger/lps4pba2,data/velocyto/lps4pba2.loom

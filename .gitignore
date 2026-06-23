@@ -1,4 +1,4 @@
-# This repository intentionally contains documentation and selected results only.
+# This repository contains reviewed public code, documentation, and results.
 
 # Private local workspaces and Git-history backups
 /dev/
@@ -28,6 +28,12 @@
 *.ps1
 *.bat
 
+# Approved sanitized publication-reproduction code
+!projects/monocyte-publication/*.py
+!projects/crispr-velocity/scripts/*.py
+!projects/crispr-velocity/scripts/*.sh
+!projects/crispr-velocity/scripts/*.ps1
+
 # Models, datasets, archives, and analysis objects
 *.pt
 *.pth
@@ -44,6 +50,11 @@
 *.zip
 *.tar
 *.gz
+
+# Local data/results for the public monocyte workflow
+projects/monocyte-publication/data/
+projects/monocyte-publication/results/
+/data/
 
 # Logs, caches, and editor files
 *.log

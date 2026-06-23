@@ -1,0 +1,12 @@
+sample,condition,format,path,source_accession
+pbs1,PBS,10x_mtx,data/cellranger/pbs1/outs/filtered_feature_bc_matrix,
+pbs2,PBS,10x_mtx,data/cellranger/pbs2/outs/filtered_feature_bc_matrix,
+pbs3,PBS,10x_mtx,data/cellranger/W_PBS/outs/filtered_feature_bc_matrix,GSE182237
+lps1,LPS,10x_mtx,data/cellranger/lps1/outs/filtered_feature_bc_matrix,
+lps2,LPS,10x_mtx,data/cellranger/lps2/outs/filtered_feature_bc_matrix,
+lps3,LLPS,10x_mtx,data/cellranger/W_LLPS/outs/filtered_feature_bc_matrix,GSE182237
+hps1,HLPS,10x_mtx,data/cellranger/W_HLPS/outs/filtered_feature_bc_matrix,GSE182355
+pba1,4-PBA,10x_mtx,data/cellranger/A4PBA1/outs/filtered_feature_bc_matrix,
+pba2,4-PBA,10x_mtx,data/cellranger/A4PBA2/outs/filtered_feature_bc_matrix,
+lpspba1,LPS+4-PBA,10x_mtx,data/cellranger/lps4pba1/outs/filtered_feature_bc_matrix,
+lpspba2,LPS+4-PBA,10x_mtx,data/cellranger/lps4pba2/outs/filtered_feature_bc_matrix,

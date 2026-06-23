@@ -1,0 +1,9 @@
+sample,condition,format,path,source_accession
+pbs1,PBS,dense_table,data/WT1PBS1pro.txt,GSE182237
+pbs2,PBS,dense_table,data/WT1PBS2pro.txt,GSE182237
+pbs3,PBS,dense_table,data/WT2PBSpro.txt,GSE182237
+llps1,LPS,dense_table,data/WT1LLPS1pro.txt,GSE182237
+llps2,LPS,dense_table,data/WT1LLPS2pro.txt,GSE182237
+llps3,LPS,dense_table,data/WT2LLPSpro.txt,GSE182237
+lpspba1,LPS+4-PBA,10x_mtx,data/LPS4PBA1,GSE182355
+lpspba2,LPS+4-PBA,10x_mtx,data/LPS4PBA2,GSE182355

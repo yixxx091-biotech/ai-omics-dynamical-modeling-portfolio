@@ -1,0 +1,21 @@
+name: crispr-velocity-demo
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - samtools
+  - velocyto.py
+  - scanpy
+  - scvelo
+  - anndata
+  - loompy
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - h5py
+  - python-igraph
+  - leidenalg
+  - louvain
+  - scikit-learn
