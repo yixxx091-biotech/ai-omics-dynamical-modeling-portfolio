@@ -21,3 +21,27 @@ and independent biological validation.
 
 Machine-readable metrics and representative sample plots are in
 [`evidence`](evidence/).
+
+## Reviewed method capsule
+
+The [`capsule`](capsule/) directory provides a small CPU-runnable
+implementation of the main methodological ideas:
+
+- gene-wise query/key focusing with signed score compression;
+- optional time conditioning;
+- masked iterative Euler-style state updates;
+- point, delta, derivative, and semigroup-consistency objectives;
+- deterministic training and evaluation on a synthetic coupled biological
+  system;
+- lightweight unit tests for shapes, masks, reproducibility, and constraints.
+
+The capsule is derived from the active private research implementation but is
+not checkpoint-compatible with it. It deliberately excludes full experiment
+policy, large datasets, checkpoints, proprietary run history, and unreleased
+application-specific code.
+
+See:
+
+- [Scientific reasoning](SCIENTIFIC_REASONING.md)
+- [Capsule README](capsule/README.md)
+- [Public QC report](QC_REPORT.md)

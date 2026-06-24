@@ -9,6 +9,11 @@ mapping from the archived Li Lab scripts to the public Python commands.
 See [RUN_REPORT.md](RUN_REPORT.md) for the verified real-data execution
 summary.
 
+See the [single-cell data quality and harmonization guide](docs/SINGLE_CELL_DATA_QUALITY_GUIDE.md)
+or [download its PDF](docs/single_cell_data_quality_guide.pdf) for a concise
+explanation of sequencing QC, Scanpy filtering, normalization, scaling,
+visual assessment, PBS-anchored comparisons, and cross-study harmonization.
+
 ## What the archived analysis did
 
 The main publication-preparation branch:

@@ -1,0 +1,13 @@
+{
+  "seed": 17,
+  "features": 8,
+  "hidden": 32,
+  "refine_steps": 3,
+  "step_scale": 0.3333333333,
+  "learning_rate": 0.003,
+  "epochs": 200,
+  "point_weight": 1.0,
+  "delta_weight": 0.5,
+  "derivative_weight": 0.25,
+  "semigroup_weight": 0.1
+}

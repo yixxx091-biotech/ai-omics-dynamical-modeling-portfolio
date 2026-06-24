@@ -33,6 +33,8 @@
 !projects/crispr-velocity/scripts/*.py
 !projects/crispr-velocity/scripts/*.sh
 !projects/crispr-velocity/scripts/*.ps1
+!projects/lazyformer-ode/capsule/*.py
+!projects/lazyformer-ode/capsule/tests/*.py
 
 # Models, datasets, archives, and analysis objects
 *.pt
@@ -54,6 +56,8 @@
 # Local data/results for the public monocyte workflow
 projects/monocyte-publication/data/
 projects/monocyte-publication/results/
+projects/lazyformer-ode/capsule/demo_output/
+projects/lazyformer-ode/capsule/qc_smoke/
 /data/
 
 # Logs, caches, and editor files

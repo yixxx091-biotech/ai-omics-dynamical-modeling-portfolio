@@ -105,6 +105,14 @@ Run 29 examples:
 These plots demonstrate experimental behavior; they are not a claim of
 clinical, regulatory, or universal predictive validity.
 
+The project now also includes a reviewed
+[runnable method capsule](projects/lazyformer-ode/capsule/) and a
+[scientific reasoning note](projects/lazyformer-ode/SCIENTIFIC_REASONING.md).
+The capsule demonstrates gene-wise focus, time conditioning, iterative
+Euler-style updates, feature masks, and trajectory-consistency losses on a
+small synthetic coupled system. It is intentionally compact and is not a
+release of the full research trainer or trained checkpoints.
+
 ### Published monocyte analysis: Python reimplementation
 
 The [monocyte publication workflow](projects/monocyte-publication/) documents
